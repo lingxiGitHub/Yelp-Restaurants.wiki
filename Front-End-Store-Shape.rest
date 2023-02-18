@@ -1,0 +1,59 @@
+## Yelp Store Shape:
+
+```js
+store = {
+    session: {},
+    restaurants: {
+        allRestaurants: {
+            [restaurantId]: {
+                restaurantData,
+            },
+        },
+        singleRestaurant: {
+            restaurantData,
+            RestaurantImages: [imagesData],
+            User: {
+                userData,
+            },
+        },
+    },
+
+    photos: {
+        restaurant: {
+            [photoId]: {
+                photoData,
+                User: {
+                    userData,
+                },
+            },
+        },
+    },
+
+    reviews: {
+        // When on a single restaurant, use the restaurant slice.
+        restaurant: {
+            [reviewId]: {
+                reviewData,
+                User: {
+                    userData,
+                },
+                ReviewImages: [imagesData],
+            },
+        },
+        // When on the user's reviews, use the user slice.
+        user: {
+            [reviewId]: {
+                reviewData,
+                User: {
+                    userData,
+                },
+                Restaurant: {
+                    restaurantData,
+                },
+                ReviewImages: [imagesData],
+            },
+        },
+    },
+};
+
+```
