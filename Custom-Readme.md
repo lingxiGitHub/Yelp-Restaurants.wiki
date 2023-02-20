@@ -1,15 +1,15 @@
 Yelp Clone
 LSCX, is a website for restaurant internet search and review service
 
-Users can signup/ login, and then create/update/delete their our restaurant
+1. Users can signup/ login, and then create/update/delete their our restaurant
 
-Users can search different restaurant
+2. Users can search different restaurant
 
-Users can view current restaurant's reviews.
+3. Users can view current restaurant's reviews.
 
-Users can create/update/delete their review on restaurant detail page.
+4. Users can create/update/delete their review on restaurant detail page.
 
-Users can view different user's userProfile, also can delete their own's userProfile.
+5.Users can view different user's userProfile, also can delete their own's userProfile.
 
 Welcome to LSCX Home page, there are lots of restaurants here.
 https://restaurant-business.onrender.com/
