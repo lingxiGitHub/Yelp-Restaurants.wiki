@@ -9,7 +9,7 @@ LSCX, is a website for restaurant internet search and review service
 
 4. Users can create/update/delete their review on restaurant detail page.
 
-5.Users can view different user's userProfile, also can delete their own's userProfile.
+5. Users can view different user's userProfile, also can delete their own's userProfile.
 
 Welcome to LSCX Home page, there are lots of restaurants here.
 https://restaurant-business.onrender.com/
