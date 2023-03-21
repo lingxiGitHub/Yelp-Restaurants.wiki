@@ -38,11 +38,3 @@ YelpClone, is a website for internet search and review service, we'll focus on r
 * All users and nonusers can view other users profile pages
 * Users have the ability to add a biography page along with other details.
 
-
-## Bonus
-## 6. Map
-
-* All users and nonusers are able to utilize the map feature
-* Each business page consists of a displayed map
-* On a business page, users would be redirected to a page with a map when they click on the “Get Directions” button. Users being redirected to the map page will be able to find the estimated time of arrival and directions if they input their starting location.
-* When results of a search appear, the map will show businesses that meet the criteria
